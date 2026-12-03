@@ -1,3 +1,14 @@
+.centralizar{
+  text-align: center;
+}
+
+.box{
+  background-color:whitesmoke;
+  border-radius: 30px;
+  height: 500px;
+  
+}
+
 body {
   background-color:lightblue
 }
