@@ -1,0 +1,14 @@
+body {
+    background-color:cornflowerblue
+}
+.botao{
+    background-color:rgb(13, 99, 128);
+    border-radius: 10px;
+}
+.paragrafos{
+    color: white;
+}
+.imagens{
+    max-width: 10%;
+    height: auto;
+}
