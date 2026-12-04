@@ -1,0 +1,9 @@
+
+article {
+    transition: 0.3s;
+}
+
+article:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.02);
+}
